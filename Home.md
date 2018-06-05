@@ -1,1 +1,1 @@
-Welcome to the Software-Engineering-Class-Node.js wiki!
+Bem Vindo! Está é a Wiki de uma Aplicação usando **Node.JS** e **Express ** que foi desenvolvida para uma atividade de Engenharia de Software, do curso de **Análise e Desenvolvimento de Sistemas** da **Faculdade de Tecnologia Senac** - Pelotas.
