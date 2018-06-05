@@ -16,4 +16,8 @@ Agora basta iniciar a aplicação:
 
 ps: Ao iniciar a aplicação, você precisará inserir algumas especificações do seu projeto, mas é possível ignorar, apenas deixando em branco até a confirmação de criação do projeto ou utilizando o comando `-y`.
 
+E assim a nossa aplicação está pronta para começar. No futuro você poderá precisar instalar outras dependências, como o **mongoose**, **nodemon** e outros de sua preferencia e necessidade.
+
+* `npm install mongoose`
+* `npm install nodemon`
 
