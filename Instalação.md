@@ -1,6 +1,5 @@
-**Instalando NODE.JS**
+## Instalando NODE.JS
 
-***
 
 Para realizar a instalação, o primeiro passo é entrar no site do [Node.JS](https://nodejs.org/) e em seguida fazer o download de uma das versões disponíveis.
 
