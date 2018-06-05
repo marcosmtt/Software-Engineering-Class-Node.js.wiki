@@ -4,5 +4,5 @@ Comece abrindo o terminal e verificando se o Node e o NPM estãO instalados. Par
 `node -v`
 `npm -v`
 
-Em seguida, crie o diretório onde seu projeto será instalado.
+Em seguida, crie o diretório onde seu projeto será instalado:
 `mkdir node-project`
