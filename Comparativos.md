@@ -1,0 +1,4 @@
+## Node.js X PHP
+Em comparativo a outras linguagens como PHP, Node.JS ainda é muito novo, considerando a maturidade que PHP já possui. Mas, pode ser considerado algumas vantagens como a praticidade de poder criar aplicações muito mais rápido e dominando uma única línguagem, melhorando a produtividade, seus módulos são instalados e iniciados somente na primeira vez que são chamados, em seguida, estarão sempre disponíveis. 
+
+Mas, no final, comparar com outras ferramentas ou linguagens acaba se tornando principalmente uma questão de gosto, criando divergências na qualidade das aplicações em casos mais específicos que irão fazer um melhor uso dos recursos oferecidos pela linguagem.
